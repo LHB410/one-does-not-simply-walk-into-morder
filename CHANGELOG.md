@@ -2,6 +2,17 @@
 
 All notable changes to the Walk to Mordor project.
 
+## [3.4.0] - Ruby 4.0 upgrade & dependency CVE patches
+
+### Changed
+- Ruby upgraded 3.4.4 → 4.0.10 (`.ruby-version`, `Gemfile`, `Dockerfile`).
+
+### Security
+- Patch all gems flagged by bundle-audit (conservative update, flagged gems only).
+- Rails stack bumped to 8.0.5.2 (Action Pack strong-params bypass, Active Storage file read/write + RCE, Action View XSS, Active Support DoS).
+- addressable 2.10.0, bootsnap 1.27.2, crass 1.0.10, debug 1.13.3, jwt 3.6.1, kamal 2.13.0, loofah 2.25.3, msgpack 1.8.8, net-ssh 8.3.1, nokogiri 1.20.0, puma 8.2.1, rack 3.2.9, rails-html-sanitizer 1.7.2, rdoc 8.2.0, rubyzip 3.10.2, websocket-driver 0.9.2, websocket-extensions 0.3.0.
+- New transitive dependency: openssl 4.1.0 (required by net-ssh 8).
+
 ## [3.3.3] - Dead Marshes & Shelob's Lair pin badges
 
 ### Added
